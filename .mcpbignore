@@ -8,3 +8,4 @@ package.json
 .gitignore
 .mcpbignore
 README.md
+RELEASING.md
